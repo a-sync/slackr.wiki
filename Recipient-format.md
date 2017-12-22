@@ -14,6 +14,8 @@ https://api.slack.com/custom-integrations/incoming-webhooks#channel_override
 `C` - Channel (Public) eg. C12345678  
 `G` - Group (Private Channel) eg. G12345678
 
+![recipient-types](https://user-images.githubusercontent.com/14183614/34314963-3f4b2de8-e77a-11e7-8c90-4bd750d37c25.jpg)
+
 ***
 
 >**Just one more thing: channels**  
