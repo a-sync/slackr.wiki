@@ -1,6 +1,6 @@
 ## Important
 ### [@username](https://my.slack.com/account/settings#username) format as a recipient (-r) is deprecated!
-### [Slack API support will be removed on 2018-09-12!](https://api.slack.com/changelog/2017-09-the-one-about-usernames)
+### [Slack API support was removed on 2018-09-12.](https://api.slack.com/changelog/2017-09-the-one-about-usernames)
 
 Replace it with **direct message channel ID** or **member ID**.  
 https://api.slack.com/custom-integrations/incoming-webhooks#channel_override  
