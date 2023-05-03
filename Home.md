@@ -1,4 +1,4 @@
-**Slack's channel-like IDs**:  
+# **Slack's channel-like IDs**:  
 `U` - User / member ID (message via slackbot IM) eg. U12345678  
 `D` - Direct Message (IM, MPDM(Multi-Party Direct Message)) eg. D12345678  
 `C` - Channel (Public) eg. C12345678  
